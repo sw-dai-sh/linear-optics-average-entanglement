@@ -38,6 +38,12 @@ The script constructs the explicit U4, verifies that Alice's reduced state is I_
 
 arXiv:1702.05209 introduced the multi-mode Alice problem and gave the n=4, M_A=M_B=2 bound log2 9, with numerical evidence up to n=7. This note proves the average-entropy bound for all n>=4 in the M_A=M_B=2 case and gives an exact equality construction. To our knowledge this all-n q=2 case has not been reported; a complete citation-chain check is pending.
 
+## AI contribution / provenance
+
+This work was carried out jointly by the human author and AI assistants. The human author selected the research direction, set the kill criteria, checked the literature, and verified all results. AI systems -- **DeepSeek**, **Qwen (通义千问)**, and **DeepSeek-V4.1-flash** -- contributed to derivations, code, literature search, and drafting. All mathematical claims and code were checked by the human author, who takes responsibility for the content. AI systems are not formal authors.
+
+See `AI_USAGE.md` for details.
+
 ## Citation
 
 If you use this note, please cite the repository and arXiv:1702.05209.

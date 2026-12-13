@@ -1,5 +1,9 @@
 # An Exact Average-Entanglement Bound for Two-Mode Parties in Linear Optics
 
+**Author**: sw-dai-sh (human)
+
+**AI collaborators**: DeepSeek, Qwen (通义千问), DeepSeek-V4.1-flash
+
 **Status**: final draft (q=2 case). q>=3 open.
 
 ## Abstract
@@ -132,6 +136,10 @@ arXiv:1702.05209 introduced the multi-mode Alice problem and gave the n=4, M_A=M
 ## 8. Conclusion
 
 For M_A=M_B=2, Conjecture V.1 is established: max bar S = log2 9 for all n>=4, with a strict upper bound and an analytic equality construction. The q>=3 cases remain open.
+
+## 9. AI use and contributions
+
+This work was carried out jointly by the human author and AI assistants. The human author selected the research direction, set the kill criteria, checked the literature, and verified all results. The AI systems DeepSeek, Qwen (通义千问), and DeepSeek-V4.1-flash contributed to derivations, code, literature search, and drafting. All mathematical claims and code were checked by the human author, who takes responsibility for the content. AI systems are not formal authors.
 
 ## References
 

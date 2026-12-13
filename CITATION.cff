@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this note, please cite it and arXiv:1702.05209."
+message: "If you use this note, please cite it and arXiv:1702.05209. Human-AI joint work; AI systems are not formal authors."
 title: "An exact average-entanglement bound for two-mode parties in linear optics"
 authors:
   - name: "sw-dai-sh"

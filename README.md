@@ -1,6 +1,6 @@
 # Average entanglement in linear optics: an all-q upper bound, equality rigidity, and the q=3 numerical window
 
-**Status:** research note v0.3.0 / preliminary, not peer-reviewed. Updated 2026-12-15.
+**Status:** research note v0.3.1 / preliminary, not peer-reviewed. Updated 2026-12-15.
 
 ## Main results
 
@@ -18,7 +18,7 @@
 
        4.804687795 <= max bar S(q=3,n=6) <= log2 30 = 4.906890596.
 
-   Diagnostics indicate that the k=3 block is the main obstruction: ratio3=|det M3|/(P3/10)^5 <= 0.7978 in 4190 local optimizations (target 1), N=Tr sqrt(rho_A) <= 5.3696 (target sqrt30=5.4772), purity Tr(rho_A^2) >= 0.0370186 in 1906 local optimizations (target 1/30=0.0333333). If one proves Tr(rho_A^2)>1/30, then N<sqrt30 follows. At P3=1/3, the largest singular value of M3 is numerically >= about 0.332 (target 0.1826).
+   Diagnostics indicate that the k=3 block is the main obstruction: ratio3=|det M3|/(P3/10)^5 <= 0.7978 in 4190 local optimizations (target 1), N=Tr sqrt(rho_A) <= 5.3696 (target sqrt30=5.4772), purity Tr(rho_A^2) >= 0.0370186 in 1906 local optimizations (target 1/30=0.0333333). If one proves Tr(rho_A^2)>1/30, then N<sqrt30 follows; proving the numerical value >=0.0370186 would give N<=5.43358 and S<=4.87383 < log2 30. At P3=1/3, the largest singular value of M3 is numerically >= about 0.332 in a real O(6) constrained search (target 0.1826).
 
 5. **q=4 window.** For q=4,n=8,
 

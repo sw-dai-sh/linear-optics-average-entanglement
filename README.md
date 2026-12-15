@@ -1,6 +1,6 @@
 # Average entanglement in linear optics: an all-q upper bound, equality rigidity, and the q=3 numerical window
 
-**Status:** research note v0.3.1 / preliminary, not peer-reviewed. Updated 2026-12-15.
+**Status:** research note v0.3.2 / preliminary, not peer-reviewed. Updated 2026-12-15.
 
 ## Main results
 

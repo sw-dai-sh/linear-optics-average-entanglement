@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: "If you use this note, please cite it and arXiv:1702.05209. Human-AI joint work; AI systems are not formal authors."
-title: "Average entanglement in linear optics: exact q=1,2 results, an all-q upper bound, and a q=3 counterexample"
+title: "Average entanglement in linear optics: an all-q upper bound, equality rigidity, and the q=3 numerical window"
 authors:
   - name: "sw-dai-sh"
 repository-code: "https://github.com/sw-dai-sh/linear-optics-average-entanglement"
 license: MIT
 type: software
-version: "0.2.0"
+version: "0.3.0"
 date-released: "2026-12-15"

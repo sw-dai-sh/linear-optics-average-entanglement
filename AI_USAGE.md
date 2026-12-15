@@ -26,4 +26,4 @@ This repository is a human-AI joint research output.
 
 AI systems are not formal authors. All mathematical claims and code were checked by the human author. The human author is responsible for the final content.
 
-Date: 2026-12-13.
+Date: 2026-12-15 (v0.3.0; literature/thesis follow-up and structural diagnostics added).
